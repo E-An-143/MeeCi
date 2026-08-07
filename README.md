@@ -64,6 +64,16 @@
 
 ## 技术架构
 
+| 文件 | 测试内容 |
+|---|---|
+| `test_reader.py` | MDX/MDD 解析器核心：编码、压缩、解密、重定向、通配符/子串搜索等 |
+| `test_lazy.py` | 懒加载机制：词典 stub、切换、删除、去重导入、`file://` 资源重写 |
+| `test_detect.py` | 词典组件自动检测（css/js/mdd） |
+| `test_discovery.py` | 启动时词典目录扫描 |
+| `test_import.py` | 词典导入复制流程 |
+| `make_test_dicts.py` | 测试工具：合成各种格式的测试用假词典 |
+
+
 | 模块 | 职责 |
 |---|---|
 | `mdx_reader.py` | 纯 Python 解析 MDX/MDD：LZO 解压、样式标记替换、前缀/子串/通配符检索 |
