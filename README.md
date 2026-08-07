@@ -75,9 +75,6 @@ build.bat
 :: 打包安装程序（dist\MEECI-setup.exe）
 build_sfx.bat
 
-:: 运行测试
-python tests\test_reader.py
-python tests\test_lazy.py
 ```
 
 ## 技术架构
