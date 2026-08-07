@@ -69,9 +69,6 @@
 python -m pip install PySide6
 python app.py
 
-:: 打包便携版（dist\MEECI\，不含词典）
-build.bat
-
 :: 打包安装程序（dist\MEECI-setup.exe）
 build_sfx.bat
 
