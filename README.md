@@ -1,6 +1,5 @@
 # MEECI 觅词
 
-![MEECI](meeci-icon-transparent.svg)
 
 一个开箱即用的 **MDict（.mdx / .mdd）词典阅读器**，内置 Chromium 内核，纯 Python 解析词典文件。
 
