@@ -2,6 +2,7 @@
 
 
 一个开箱即用的 **MDict（.mdx / .mdd）词典阅读器**，内置 Chromium 内核，纯 Python 解析词典文件。
+注意：MeeCi目前只适配了部分En - En 和 En - Ch词典，其他语言或类型的词典可能无法正常解析。
 
 - **原汁原味排版**：词典条目 HTML/CSS/JS 原样渲染，简繁切换、关联词跳转、图片、发音等交互完整可用
 - **零外部依赖**：MDX/MDD 解析全部由项目自带纯 Python 实现
@@ -84,8 +85,8 @@ python tests\test_lazy.py
 
 | 模块 | 职责 |
 |---|---|
-| `mdx_reader.py` | 纯 Python 解析 MDX/MDD：LZO 解压、RIPEMD-128 解密、`@@@LINK=` 重定向、样式标记替换、前缀/子串/通配符检索 |
-| `resource_server.py` | 本地 HTTP 服务：词条页渲染、资源解析（磁盘 → MDD）、JSON API、词典懒加载管理 |
+| `mdx_reader.py` | 纯 Python 解析 MDX/MDD：LZO 解压、RIPEMD-128 解密、样式标记替换、前缀/子串/通配符检索 |
+| `resource_server.py` | 本地 HTTP 服务：词条页渲染、资源解析、JSON API、词典懒加载管理 |
 | `detect_resources.py` | 词典组件自动检测（css/js/mdd） |
 | `history_store.py` | SQLite 历史/收藏/设置存储 |
 | `ui/` | Web 前端壳（QtWebEngine 渲染） |
