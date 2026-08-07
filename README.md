@@ -62,18 +62,6 @@
 
 完整的使用说明（界面介绍、历史/收藏管理、常见问题等）见 App 内点右上角「?」。
 
-## 从源码构建
-
-```bat
-:: 运行开发版
-python -m pip install PySide6
-python app.py
-
-:: 打包安装程序（dist\MEECI-setup.exe）
-build_sfx.bat
-
-```
-
 ## 技术架构
 
 | 模块 | 职责 |
