@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MEECI 觅词</title>
+<link rel="stylesheet" href="shell.css">
+</head>
+<body>
+<div id="app" class="light">
+  <header class="topbar">
+    <div class="dict-wrap">
+      <button id="dictBtn" class="dict-btn" title="切换词典">
+        <span id="dictTitle">加载中…</span>
+        <span class="caret">▾</span>
+      </button>
+      <div id="dictMenu" class="menu hidden">
+        <div id="dictList"></div>
+        <div class="menu-actions" id="menuActions">
+          <button id="importBtn" class="btn ghost">导入词典</button>
+          <span id="dictCount" class="menu-count" title="App 内保存的词典总数">觅词已掌握了0部词典</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="search-group">
+      <input id="searchInput" type="text" autocomplete="off" spellcheck="false"
+             placeholder="我能帮到你什么？">
+      <button id="searchBtn" class="btn primary">查 询</button>
+      <button id="favBtn" class="icon-btn" title="收藏当前词条">☆</button>
+      <button id="helpBtn" class="icon-btn" title="使用帮助">?</button>
+      <div id="suggestBox" class="suggest hidden"></div>
+    </div>
+  </header>
+
+  <div class="body">
+    <aside class="sidebar">
+      <div class="tabs">
+        <button id="tabHistory" class="tab active">
+          <span class="tab-name">历史</span>
+          <span class="tab-num" id="historyCount">0</span>
+        </button>
+        <button id="tabFav" class="tab">
+          <span class="tab-name">收藏</span>
+          <span class="tab-num" id="favCount">0</span>
+        </button>
+      </div>
+      <ul id="itemList" class="item-list"></ul>
+      <div class="list-tools">
+        <button id="multiBtn" class="btn ghost" title="多选">多选</button>
+        <button id="exportBtn" class="btn ghost" title="导出为 CSV">导出</button>
+        <button id="clearBtn" class="btn ghost danger" title="清空列表">清空</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <div id="emptyState" class="empty-state">
+        <div class="empty-icon">🔍</div>
+        <p>支持前缀联想、子串与通配符搜索<br><br>
+          <span class="dim">前缀联想：正常输入单词拼写即可查询。</span><br><br>
+          <span class="dim">子串搜索：输入单词中的一段字母，即可找到包含它的单词。例如输入「pple」，可找到 apple、pineapple。</span><br><br>
+          <span class="dim">通配符搜索：「*」代表任意数量的字母，「?」代表一个字母。例如输入「ap*le」可找到 apostle、apple，<br>
+          &nbsp;&nbsp;&nbsp;输入「a?ple」可找到 ample、apple。<br>
+          &nbsp;&nbsp;&nbsp;两者可以组合使用，例如输入「a?p*e」可找到 alpenrose、apple。</span>
+        </p>
+      </div>
+      <div id="resultsView" class="results hidden">
+        <div class="results-head">
+          <span id="resultsTitle"></span>
+          <button id="resultsClose" class="btn ghost sm">关闭</button>
+        </div>
+        <div id="resultsList" class="results-list"></div>
+      </div>
+      <iframe id="view" class="view hidden" sandbox="allow-scripts allow-same-origin allow-popups"></iframe>
+    </main>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <div id="confirmModal" class="modal hidden">
+    <div class="modal-box">
+      <h3>移除词典</h3>
+      <p id="confirmText"></p>
+      <div class="modal-actions">
+        <button id="confirmCancel" class="btn ghost">取消</button>
+        <button id="confirmDelete" class="btn danger">删除词典文件</button>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="shell.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1024"
+     height="1024"
+     viewBox="0 0 1024 1024"
+     fill="none">
+  <title>MEECI 觅词应用图标</title>
+  <g stroke="#111111" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="430" cy="400" r="260" stroke-width="44"/>
+    <path d="M614 584 L814 784" stroke-width="44"/>
+    <path d="M335 330 H525" stroke-width="28"/>
+    <path d="M335 400 H525" stroke-width="28"/>
+    <path d="M335 470 H525" stroke-width="28"/>
+  </g>
+</svg>
